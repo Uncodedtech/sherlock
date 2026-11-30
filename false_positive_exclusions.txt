@@ -1,8 +1,9 @@
-APClips
 Airliners
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
+BoardGameGeek
 Chatujme.cz
 Codolio
 DeviantArt
@@ -17,6 +18,8 @@ Linktree
 ObservableHQ
 Odysee
 PCGamer
+Pychess
+Rajce.net
 Rarible
 Realmeye
 Reddit
@@ -42,4 +45,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
