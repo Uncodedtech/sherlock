@@ -1,9 +1,8 @@
 Airliners
+AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
-BoardGameGeek
 Chatujme.cz
 Codolio
 DeviantArt
@@ -18,8 +17,6 @@ Linktree
 ObservableHQ
 Odysee
 PCGamer
-Pychess
-Rajce.net
 Rarible
 Realmeye
 Reddit
@@ -39,6 +36,7 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
