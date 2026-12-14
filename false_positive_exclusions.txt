@@ -4,7 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
 Championat
 Chatujme.cz
 Codolio
@@ -28,7 +27,6 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Spotify
 Trakt
 TryHackMe
 Velomania
