@@ -11,9 +11,11 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+HackerRank
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Linktree
 Memrise
 ObservableHQ
@@ -27,6 +29,7 @@ RocketTube
 Scribd
 Shelf
 SlideShare
+Spotify
 Trakt
 TryHackMe
 Velomania
