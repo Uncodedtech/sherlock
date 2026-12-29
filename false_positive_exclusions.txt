@@ -4,15 +4,17 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
+Blogger
 Championat
 Chatujme.cz
+Codecademy
 Codolio
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerOne
 Hashnode
-Houzz
 Hubski
 Instapaper
 Kongregate
@@ -20,9 +22,7 @@ Linktree
 Memrise
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
