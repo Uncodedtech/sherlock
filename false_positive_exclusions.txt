@@ -4,10 +4,9 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
+Audiojungle
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 DMOJ
 DeviantArt
@@ -20,6 +19,7 @@ Instapaper
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -36,7 +36,6 @@ Trakt
 TryHackMe
 Velomania
 Vero
-WebNode
 Wikipedia
 YandexMusic
 authorSTREAM
